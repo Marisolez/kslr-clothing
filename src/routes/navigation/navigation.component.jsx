@@ -1,5 +1,6 @@
 import { Link, Outlet } from "react-router-dom";
 import CrwnLogo from '../../assets/crown.svg?react'
+import './navigation.styles.scss'
 
 
 const Navigation = () => {
@@ -15,9 +16,9 @@ const Navigation = () => {
             SHOP
           </Link>
           <Link className="nav-link" to="/shop">
-            ABOUT
+            Contact
           </Link>
-          <Link className="nav-link" to="/shop">
+          <Link className="nav-link" to="/sign-in">
             SIGN IN
           </Link>
         </div>
