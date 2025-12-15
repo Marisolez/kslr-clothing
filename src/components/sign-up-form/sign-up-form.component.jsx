@@ -6,7 +6,7 @@ import {
   createUserDocumentFromAuth,
 } from "../../utils/firebase/firebase.utils";
 
-import './sign-up-form.styles.scss'
+import "./sign-up-form.styles.scss";
 
 const defaultFormField = {
   displayName: "",
@@ -34,6 +34,7 @@ const SignUpForm = () => {
         email,
         password
       );
+
       await createUserDocumentFromAuth(user, { displayName });
       resetFormFields();
     } catch (error) {
@@ -56,7 +57,6 @@ const SignUpForm = () => {
         <h2>Don't have an account?</h2>
         <span>Sign Up with your email and password</span>
         <form action="" onSubmit={handleSubmit}>
-          
           <FormInput
             label="Display Name"
             type="text"
