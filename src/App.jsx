@@ -6,12 +6,7 @@ import Navigation from "./routes/navigation/navigation.component";
 // import SignIn from "./routes/sing-in/sign-in.component";
 import Authentication from "./routes/authentication/authentication.component";
 // import Directory from "./components/directory/directory.component";
-
-
-
-const Shop = () => {
-  return <h1>I am a shop page</h1>;
-};
+import Shop from "./routes/shop/shop.component";
 
 const App = () => {
   return (
